@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: dark --default, light --prefersdark;
+  root: ":root";
+  include: ;
+  exclude: ;
+  prefix: ;
+  logs: true;
+}
+html {
+  overflow-y: scroll; /* บังคับให้ scrollbar มองเห็นตลอดเวลา */
+}
